@@ -138,4 +138,4 @@ Now these **Executors** can be used to integrate with **GeneralQAAgent** to make
 ## Final Outcome
 
 Using **Spring AI A2A Server** , we are successfully able to expose any Agent/AI Service applications built using **Langchain4j** as A2A Server.
-![a2aoutput](langchain4j-a2a-springboot-server/src/main/resources/A2A.jpeg)
+![a2aoutput](langchain4j-a2a-springboot-server/src/main/resources/A2A.png)
