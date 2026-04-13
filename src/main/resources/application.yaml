@@ -1,0 +1,19 @@
+server:
+    port: 8767
+    servlet:
+        context-path: /a2aserver
+spring:
+  application:
+    name: a2aserver
+  ai:
+    a2a:
+      server:
+        enabled: true
+
+langchain4j:
+  community:
+    dashscope:
+      chat-model:
+        api-key: <>
+        base-url: <>
+        model-name: qwen-max
